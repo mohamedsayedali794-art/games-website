@@ -1,0 +1,122 @@
+/* ******************************** */
+
+
+@media screen and (max-width:768px) {
+    #title h1 {
+        font-size: 32px;
+
+    }
+    .heading{
+         background-attachment: scroll;
+    }
+    #title .lorem2{
+         font-size: 32px;
+    }
+
+    nav .logo {
+        text-align: start !important;
+    }
+
+    .continer {
+        width: 90%;
+        margin: auto;
+    }
+
+    #title {
+        margin: auto;
+
+    }
+
+    .btn-title {
+        flex-flow: column;
+        width: 100%;
+        gap: 20px;
+    }
+
+    .btn-title button {
+        width: 100%;
+
+    }
+
+    /* *************************************** */
+    .bto button {
+        position: relative;
+        top: 100px;
+        margin: 0px 20px;
+    }
+
+    .carousel-control-prev {
+        left: 150px;
+    }
+
+
+    .btn-sec2 {
+        width: 90%;
+        display: block;
+        position: relative;
+        top: 0;
+        left: 0;
+        font-size: 12px;
+        white-space: nowrap;
+        padding: 7px 20px;
+        margin-top: 40px;
+
+
+    }
+     .title h4::before {
+        left: 0px;
+    }
+    
+    .title h4::after {
+        right: 0%;
+    }
+
+
+}
+
+/* *******lg*** */
+@media screen and (max-width: 1024px) {
+    .heading{
+         background-attachment: scroll;
+    }
+    #title h1{
+        font-size: 32px;
+        margin: 0% 100px;
+    }
+    #title p{
+        font-size: 16px;
+    
+    }
+    /* *************sec2*********************** */
+    .title h4::before{
+        left: 35%;
+    }
+    
+    .title h4::after {
+        right: 35%;
+    }
+    .bto button {
+        position: relative;
+        top: 100px;
+        margin: 0px 20px;
+    }
+
+    .carousel-control-prev {
+        left: 50px;
+    }
+
+
+    .btn-sec2 {
+        width: 90%;
+        display: block;
+        position: relative;
+        right: 20px;
+        font-size: 12px;
+        white-space: nowrap;
+        padding: 15px 20px;
+        margin-top: 40px;
+
+
+    }
+
+}
